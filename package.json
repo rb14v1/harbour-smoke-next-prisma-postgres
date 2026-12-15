@@ -1,0 +1,13 @@
+{
+  "name": "next-prisma-postgres",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "next build", "start": "next start" },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "next": "15.5.29",
+    "prisma": "6.19.3",
+    "react": "19.1.10",
+    "react-dom": "19.1.10"
+  }
+}
